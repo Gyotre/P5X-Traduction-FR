@@ -3,13 +3,13 @@ name: Publication Automatique de la Traduction FR
 on:
   push:
     tags:
-      - 'v*'
+      - "v*"
   workflow_dispatch:
     inputs:
       version:
-        description: 'Numéro de version (ex: v1.0.2.2)'
+        description: "Numéro de version (ex: v1.1.3)"
         required: true
-        default: 'v1.0.2.2'
+        default: "v1.1.3"
 
 permissions:
   contents: write
@@ -24,25 +24,34 @@ jobs:
       - name: Configurer Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
+
+      - name: Valider et tester
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -v
+          python -m p5x_fr validate
 
       - name: Compiler les traductions et générer translation.zip
         id: build
+        env:
+          PYTHONPATH: src
         run: |
           TAG="${{ github.ref_name }}"
           if [ -z "$TAG" ] || [ "$TAG" = "main" ]; then
             TAG="${{ github.event.inputs.version }}"
           fi
-          echo "RELEASE_TAG=$TAG" >> $GITHUB_OUTPUT
-          python 02_Outils_Traduction/generer_pack_release.py "$TAG"
+          echo "RELEASE_TAG=$TAG" >> "$GITHUB_OUTPUT"
+          python -m p5x_fr release "$TAG" --out dist
 
       - name: Créer la GitHub Release compatible P5XfrLauncher
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.build.outputs.RELEASE_TAG }}
           name: Mise à jour Traduction FR ${{ steps.build.outputs.RELEASE_TAG }}
-          body_path: 06_Releases/RELEASE_NOTES.md
+          body_path: dist/RELEASE_NOTES.md
           files: |
-            06_Releases/translation.zip
+            dist/translation.zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

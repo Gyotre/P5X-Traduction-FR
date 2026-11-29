@@ -1,13 +1,14 @@
 # Python
 __pycache__/
 *.pyc
+*.egg-info/
 
-# Archives générées / téléchargées (re-téléchargeables, trop lourdes pour git)
+# Artefacts de compilation et releases locales
+build/
+dist/
 06_Releases/
 
-# Réglages personnels de l'atelier (chemin du jeu, nom du héros)
-03_Atelier_Traduction/launcher_config.json
-
-# Sauvegardes locales et automatiques
-BACKUP_TRADUCTION_FACILE_*/
+# Configuration et sauvegardes locales
+local_config.json
+BACKUP_*/
 _Sauvegardes/
