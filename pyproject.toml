@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p5x-traduction-fr"
+version = "2.0.0"
+description = "Outils de traduction française pour Persona 5: The Phantom X"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
