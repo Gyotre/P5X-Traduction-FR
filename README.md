@@ -110,7 +110,7 @@ Ne traduisez pas au jugé : utilisez scrupuleusement la terminologie officielle 
 * **Termes de combat & cartes :**
   * `Set Effect` $\rightarrow$ **`Effet d'Arcane`** (sur les Cartes) ou **`Effet de Set`**
   * `Follow Up` $\rightarrow$ **`Attaque de Suivi`**
-  * `Highlight` $\rightarrow$ **`Absolue`** (ou Highlight selon contexte P5X)
+  * `Highlight` $\rightarrow$ **` Highlight`**
   * `Debuff` $\rightarrow$ **`Malus`** / `Buff` $\rightarrow$ **`Bonus`**
   * `Stack` $\rightarrow$ **`Cumul`** (*"Stacks up to 3 times"* $\rightarrow$ *"Cumulable 3 fois"* ou *"Jusqu'à 3 cumuls"*)
 * 🔗 Référez-vous toujours au [Glossaire Officiel P5 FR](01_Documentation/Glossaire_Officiel_P5_FR.md).
