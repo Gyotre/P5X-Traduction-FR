@@ -63,3 +63,61 @@ When an ally activates a Highlight or Theurgy, increase that ally's Attack by 25
 Increase the skill level of Clear Sound by 3.=Augmente de 3 le niveau de la compétence Son cristallin.
 When <link\="s|302"><u>Virtual Concert</u></link> ends, all foes take a fixed amount of Almighty damage equal to 100% of each target's total damage taken during Virtual Concert.=Lorsque <link\="s|302"><u>Concert virtuel</u></link> prend fin, tous les ennemis subissent des dégâts fixes de type Tout-Puissant équivalents à 100 % du total des dégâts subis par chaque cible pendant Concert virtuel.
 Basic=Simple
+<size\=23>Glimmer of Night</size>=Lueur de la Nuit
+<size\=24>Dancing in Hand</size>=Invitation
+<size\=26>Blooming Heart</size>=Éclosion du Cœur
+Determination=Détermination
+Glimmer of Night Lv.$1=Lueur de la Nuit Nv.$1
+Glimmer of Night <color\=#0F69CB>Lv.$1</color>=Lueur de la Nuit <color\=#0F69CB>Nv.$1</color>
+Dancing in Hand Lv.$1=Invitation Nv.$1
+Dancing in Hand <color\=#0F69CB>Lv.$1</color>=Invitation <color\=#0F69CB>Nv.$1</color>
+Blooming Heart Lv.$1=Éclosion du Cœur Nv.$1
+Blooming Heart <color\=#0F69CB>Lv.$1</color>=Éclosion du Cœur <color\=#0F69CB>Nv.$1</color>
+Faith Lv.$1=Foi Nv.$1
+For every 1 stack of <link\="s|215"><u>Posture</u></link>, increase Bless DMG by <color\=#FFFC40>$1</color>, up to <color\=#FFFC40>$2</color>.=Pour chaque cumul de <link\="s|215"><u>Posture</u></link>, augmente les Dégâts Bénis de <color\=#FFFC40>$1</color>, jusqu'à <color\=#FFFC40>$2</color>.
+For every 1 stack of <link\="s|215"><u>Posture</u></link>, increase Bless DMG by <color\=#0169ca>$1</color>, up to <color\=#0169ca>$2</color>.=Pour chaque cumul de <link\="s|215"><u>Posture</u></link>, augmente les Dégâts Bénis de <color\=#0169ca>$1</color>, jusqu'à <color\=#0169ca>$2</color>.
+Determination Lv.$1=Détermination Nv.$1
+After other allies use HIGHLIGHT/{{B}}, increase own ATK by <color\=#FFFC40>$1</color> for $2 turns, up to $3 stacks.=Après un Highlight/{{B}} d'un allié, augmente l'ATQ de Violet de <color\=#FFFC40>$1</color> pendant $2 tours, jusqu'à $3 cumuls.
+After other allies use HIGHLIGHT/{{B}}, increase own ATK by <color\=#0169ca>$1</color> for $2 turns, up to $3 stacks.=Après un Highlight/{{B}} d'un allié, augmente l'ATQ de Violet de <color\=#0169ca>$1</color> pendant $2 tours, jusqu'à $3 cumuls.
+<color\=#66ccff>[Transform]</color>=<color\=#66ccff>[Transformation]</color>
+Transform=Transformation
+After meeting certain conditions, you can click on the Phantom Thief icon to enter Masquerade. With a $1 turns cooldown.=Après avoir rempli certaines conditions, vous pouvez cliquer sur l'icône de Violet pour entrer en Masquerade. Temps de recharge : $1 tours.
+<color\=#66ccff>[Posture]</color>=<color\=#66ccff>[Posture]</color>
+Posture=Posture
+Your skills can gain [Brave Step] and [Agile Step] as Posture. Can transform into Masquerade when reaching $1 stacks.=Ses compétences confèrent [Brave Step] et [Agile Step] comme Posture. Se transforme en Masquerade en atteignant $1 cumuls.
+<color\=#66ccff>[Masquerade]</color>=<color\=#66ccff>[Masquerade]</color>
+Masquerade=Masquerade
+Under Masquerade you can use HIGHLIGHT once, last until the the second turn you entered [Masquerade].=Sous [Masquerade], vous pouvez utiliser un Highlight une fois. Dure jusqu'au 2e tour après la transformation en [Masquerade].
+Brave Step=Brave Step
+Agile Step=Agile Step
+Dance Partner=Partenaire de Danse
+<size\=25>Bell Toll at Midnight</size>=<size\=25>Bell Toll at Midnight</size>
+Tattered Dress=Robe en lambeaux
+Extend the duration of [Dance Partner] by 1 turn. After using [Dancing in Hand], additionally increase your own and your Dance Partner's Crit Rate by $1 for $2 turns.=Augmente la durée de [Partenaire de Danse] de 1 tour. Après avoir utilisé [Invitation], augmente le Taux CRIT de $1 pendant $2 tours pour Violet et son Partenaire de Danse.
+Ball Yearning=Désir de danser
+With $1 <link\="s|215"><u>Posture</u></link> stacks, increase ATK by $2. With $3 stacks, increase Crit DMG by $4. These effects are permanent.=Avec $1 cumuls de <link\="s|215"><u>Posture</u></link>, augmente l'ATQ de $2. Avec $3 cumuls, augmente les Dégâts CRIT de $4. Ces effets sont permanents.
+Fairy's Chant=Chant de fée
+Prince's Gaze=Regard du Prince
+When using HIGHLIGHT, gain 1 stack of [Veil of Dawn]: Spend 1 stack when taking damage and evade it, cannot be used against certain skills. Increase HIGHLIGHT damage by $2 when you reach $1 stacks of <link\="s|215"><u>Posture</u></link>.=Après avoir utilisé un Highlight, obtient 1 cumul de [Voile de l'Aube] : dépense 1 cumul en subissant des dégâts pour les esquiver (sans effet sur certaines compétences). Augmente les dégâts de Highlight de $2 quand Violet atteint $1 cumuls de <link\="s|215"><u>Posture</u></link>.
+Veil of Dawn=Voile de l'Aube
+Forgotten Glass Slipper=La Pantoufle de verre oubliée
+Every Corner, a Door=Une porte, à chaque coin
+B<color\=#000000>e</color>ll Toll at Midnight=B<color\=#000000>e</color>ll Toll at Midnight
+M<color\=#000000>a</color>squerade=M<color\=#000000>a</color>squerade
+B<color\=#000000>r</color>ave Step=B<color\=#000000>r</color>ave Step
+A<color\=#000000>g</color>ile Step=A<color\=#000000>g</color>ile Step
+D<color\=#000000>a</color>ncing in Hand=I<color\=#000000>n</color>vitation
+T<color\=#000000>a</color>ttered Dress=R<color\=#000000>o</color>be en lambeaux
+V<color\=#000000>e</color>il of Dawn=V<color\=#000000>o</color>ile de l'Aube
+Cinderella Glow=Lueur de la Nuit
+Midnight Magic=Éclosion du Cœur
+Spellbound Cinders=Transformation
+Stroke of Midnight=Voile de l'Aube
+Steps of Faith=Pas de Foi
+Rhythm Count=Compte du rythme
+Charming Invite=Robe en lambeaux
+Blossoming Dance Floor=Désir de danser
+Glittering Night=Chant de fée
+Toll the Hour=Regard du Prince
+Neverending Dream=La Pantoufle de verre oubliée
+Unmasked Ball=Une porte, à chaque coin

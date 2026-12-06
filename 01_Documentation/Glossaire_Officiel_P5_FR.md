@@ -185,8 +185,8 @@ Dans les fichiers XUnity, les lignes utilisent souvent des balises Unity Rich Te
 | **This effect won't activate if stacked**| **Non cumulable** | 
 | **Debuffs**| **Malus** |
 | **Main attribute**| **Type** |
-| ****| **** |
-| **** | **** |
+| **After using**| **Après avoir utilisé** |
+| **Evade** | **Esquive** |
 | 
 | 
 | 
