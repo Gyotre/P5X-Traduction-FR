@@ -63,7 +63,7 @@ python -m unittest discover -s tests -v
 
 ## Règles de traduction
 
-* **Terminologie :** respectez le [Glossaire Officiel P5 FR](docs/Glossaire_Officiel_P5_FR.md) (`HP` → `PV`, `SP` → `PC`, etc.).
+* **Terminologie :** respectez le [Glossaire Officiel P5 FR](docs/Glossaire_Officiel_P5_FR.md) (`HP` → `PV`, `SP` → `PC`, `Highlight` → `Highlight`, etc.).
 * **Balises et variables :** conservez intactes les balises Unity (`<color=...>`, `</color>`, `<size=...>`) ainsi que `$1`, `$2`, `{{A}}`, `\n`.
 * **Interface :** dans P5X, plusieurs conteneurs (cartes de révélation, infobulles) ont une hauteur fixe de 2 lignes — privilégiez des formulations concises.
 * Pour plus de détails, consultez le [Guide du traducteur](docs/GUIDE_DU_TRADUCTEUR.md).
