@@ -67,3 +67,13 @@ python -m unittest discover -s tests -v
 * **Balises et variables :** conservez intactes les balises Unity (`<color=...>`, `</color>`, `<size=...>`) ainsi que `$1`, `$2`, `{{A}}`, `\n`.
 * **Interface :** dans P5X, plusieurs conteneurs (cartes de révélation, infobulles) ont une hauteur fixe de 2 lignes — privilégiez des formulations concises.
 * Pour plus de détails, consultez le [Guide du traducteur](docs/GUIDE_DU_TRADUCTEUR.md).
+
+---
+
+## ⚠️ Avertissement — Risques de bannissement
+
+**Persona 5: The Phantom X** étant un jeu en ligne géré par Perfect World / SEGA / Atlus, l'utilisation de mods (`BepInEx` / `XUnity.AutoTranslator`) comporte toujours un risque :
+
+* **Cachez impérativement votre ID (UID) :** Si vous publiez des captures d'écran, des vidéos ou des streams avec le patch FR activé, **masquez ou floutez toujours votre ID** visible à l'écran. Montrer votre ID en utilisant un mod vous expose directement à un signalement et à un **bannissement de votre compte**.
+* **Risque zéro inexistant :** Même si ce patch ne modifie que l'affichage du texte, l'injection via BepInEx reste contraire aux conditions d'utilisation du jeu.
+* **Clause de non-responsabilité :** Vous utilisez cette traduction à vos propres risques et périls. **En aucun cas les auteurs et contributeurs de ce projet ne pourront être tenus responsables d'une suspension ou d'un bannissement de compte.**
